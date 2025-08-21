@@ -16,6 +16,7 @@ _Technical Contributions_
 
 _Non-Technical Contributions_
 - Wiki Page
+- README
 
 ## Kimberly Zhu
 _Technical Contributions_
