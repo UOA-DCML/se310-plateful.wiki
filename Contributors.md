@@ -19,10 +19,10 @@ _Non-Technical Contributions_
 
 ## Kimberly Zhu
 _Technical Contributions_
-- Frontend setup (Issue [#6] (https://github.com/UOA-DCML/se310-plateful/issues/6))
-- Set up TomTom Map API (Issue [#17] (https://github.com/UOA-DCML/se310-plateful/issues/17))
-- Created Home page and Nav Bar (Issue [#16] (https://github.com/UOA-DCML/se310-plateful/issues/16))
-- Created restaurant details page (Issue [#19] (https://github.com/UOA-DCML/se310-plateful/issues/19))
+- Frontend setup (Issue [#6](https://github.com/UOA-DCML/se310-plateful/issues/6))
+- Set up TomTom Map API (Issue [#17](https://github.com/UOA-DCML/se310-plateful/issues/17))
+- Created Home page and Nav Bar (Issue [#16](https://github.com/UOA-DCML/se310-plateful/issues/16))
+- Created restaurant details page (Issue [#19](https://github.com/UOA-DCML/se310-plateful/issues/19))
 
 _Non-Technical Contributions_
 - Designed UI components on Figma + assets on Canva (i.e. Logo)
