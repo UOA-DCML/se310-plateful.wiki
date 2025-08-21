@@ -54,7 +54,9 @@ _Non-Technical Contributions_
 
 ## JooHyun (Chris) Kang
 _Technical Contributions_
--  text
+- Created Footer (Issue [#21] (https://github.com/UOA-DCML/se310-plateful/issues/21))
+- Set up Sonar for Code Analysis (Issue [#29] (https://github.com/UOA-DCML/se310-plateful/issues/29))
+- Set up Snyk for Vulnerability Analysis (Issue [#46](https://github.com/UOA-DCML/se310-plateful/issues/46))
 
 _Non-Technical Contributions_
-- text
+- Wiki Page
