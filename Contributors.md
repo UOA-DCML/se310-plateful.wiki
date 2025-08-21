@@ -1,0 +1,6 @@
+- https://github.com/oorjagandhi Oorja Gandhi
+- https://github.com/kimkimz Kimberly Zhu
+- https://github.com/connieding Connie Ding
+- https://github.com/shewho1119 Shihoo Park
+- https://github.com/Richman-Tan Richman Tan
+- https://github.com/jkan172 JooHyun (Chris) Kang
