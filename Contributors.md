@@ -10,9 +10,9 @@
 ## Oorja Gandhi
 _Technical Contributions_
 - MongoDB Setup 
-- SpringBoot backend setup (https://github.com/UOA-DCML/se310-plateful/issues/7)
-- Search functionality (https://github.com/UOA-DCML/se310-plateful/issues/12, https://github.com/UOA-DCML/se310-plateful/issues/11)
-- Creating endpoints (https://github.com/UOA-DCML/se310-plateful/issues/32)
+- SpringBoot backend setup (Issue [#7](https://github.com/UOA-DCML/se310-plateful/issues/32))
+- Search functionality (Issues [#11](https://github.com/UOA-DCML/se310-plateful/issues/11), [#12](https://github.com/UOA-DCML/se310-plateful/issues/12))
+- Creating endpoints (Issue [#32](https://github.com/UOA-DCML/se310-plateful/issues/32))
 
 _Non-Technical Contributions_
 - Wiki Page
