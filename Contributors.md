@@ -29,10 +29,13 @@ _Non-Technical Contributions_
 
 ## Connie Ding
 _Technical Contributions_
--  text
+- Frontend setup (Issue [#6](https://github.com/UOA-DCML/se310-plateful/issues/6))
+- Consisting Styling with Tailwind CSS (Issue [#16](https://github.com/UOA-DCML/se310-plateful/issues/16))
 
 _Non-Technical Contributions_
-- text
+- Created CONTRIBUTING.md, LICENSE, and CODE_OF_CONDUCT.md
+- Developed Issue Templates
+- Enhanced issue details to align with templates
 
 ## Shihoo Park
 _Technical Contributions_
