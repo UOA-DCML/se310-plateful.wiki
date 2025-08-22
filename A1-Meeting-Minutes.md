@@ -11,6 +11,9 @@ Action items:
 ## Meeting 2 - 01/08/2025 (2pm-3pm)
 Agenda:
 * Finalised idea: Plateful a restaurant finder application.
+  * Logo has been made!
+<img width="471" height="421" alt="image" src="https://github.com/user-attachments/assets/96fe8b5a-47ea-4a73-979f-07b583ff2130" />
+
 * Decided on tech stack
 * ECSE Team Agreement
 * Project proposal
@@ -30,13 +33,12 @@ Action items:
 * Finish off the UI design [Kimberley, Chris]
 * Set up the backend (Springboot) [Oorja, Shihoo]
 * Set up the front end [Connie, Richman]
-* Create UI assets + logo [Kimberley]
+* Create UI assets [Kimberley]
 
 ## Meeting 5 - 14/08/2025 (3pm-4pm)
 Agenda: 
 * Updates on progress of tasks from last meeting
   * Front end has been set up including home page and navigation bar
-  * Logo has been made!
   * Started setting up backend but still work in progress
 * Development session
 * Delegate next issues
