@@ -12,7 +12,7 @@ Action items:
 Agenda:
 * Finalised idea: Plateful a restaurant finder application.
   * Logo has been made!
-<img width="471" height="421" alt="image" src="https://github.com/user-attachments/assets/96fe8b5a-47ea-4a73-979f-07b583ff2130" />
+  * <img width="471" height="421" alt="image" src="https://github.com/user-attachments/assets/96fe8b5a-47ea-4a73-979f-07b583ff2130" />
 
 * Decided on tech stack
 * ECSE Team Agreement
