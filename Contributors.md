@@ -24,6 +24,7 @@ _Technical Contributions_
 - Set up TomTom Map API (Issue [#17](https://github.com/UOA-DCML/se310-plateful/issues/17))
 - Created Home page and Nav Bar (Issue [#16](https://github.com/UOA-DCML/se310-plateful/issues/16))
 - Created restaurant details page (Issue [#19](https://github.com/UOA-DCML/se310-plateful/issues/19))
+- Map markers and pop up implementation and refactoring (Issue [#47](https://github.com/UOA-DCML/se310-plateful/issues/47), [#51](https://github.com/UOA-DCML/se310-plateful/issues/51))
 
 _Non-Technical Contributions_
 - Designed UI components on Figma + assets on Canva (i.e. Logo)
