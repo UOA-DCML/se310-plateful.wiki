@@ -5,8 +5,8 @@ Agenda:
 * Discuss tech stack to use for the project
 
 Action items:
-* Everyone to come up with more ideas
-* Decide on tech stack
+* Come up with more ideas [Everyone]
+* Decide on tech stack [Everyone]
 
 ## Meeting 2 - 01/08/2025 (2pm-3pm)
 Agenda:
@@ -16,8 +16,8 @@ Agenda:
 * Project proposal
 
 Action items:
-* Start setting up repository
-* Begin drafting UI on Figma
+* Start setting up repository including making GitHub organisation [Connie]
+* Begin drafting UI on Figma [Kimberley]
 
 
 ## Meeting 3 - 08/08/2025 (4pm-5pm)
