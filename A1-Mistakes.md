@@ -1,7 +1,7 @@
 # Assignment 1 Mistakes
 
 ### **Unsquashed Commits** Creating Messy History
-In the early stages of development, we merged pull requests without squashing, which resulted in long chains of micro-commits such as “fix lint” or “typo fix.” This cluttered the commit history, made it harder to review changes, and reduced overall readability. The main reason this happened was unfamiliarity with GitHub’s “Squash and merge” option and time pressure to get code merged quickly.
+In the early stages of development, we merged pull requests without squashing, which resulted in long chains of micro-commits. This cluttered the commit history, made it harder to review changes, and reduced overall readability. We believe the main reason this happened was unfamiliarity with GitHub’s “Squash and merge” option.
 
 **Actions taken:** We changed our branch protection rules to require squash merges into main, and updated our pull request (PR) template to include a reminder to squash before merging so that each PR now contributes one meaningful, well-documented commit.
 
