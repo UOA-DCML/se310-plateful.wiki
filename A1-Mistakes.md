@@ -26,7 +26,7 @@ At one point, we accidentally pushed an API key stored in a .env file. This mist
 - [x] Documented a instructions for using local env files in CONTRIBUTION.md.
 
 ### Incomplete Pull Request Descriptions
-One mistake we made early on was submitting pull requests with bodies that lacked sufficient detail. The PR body only contained a short note or a vague summary of changes, and in a few instances, we also failed to reference the associated issue number. 
+One mistake we made early on was submitting pull requests with bodies that lacked sufficient detail. The PR body only contained a short note or a vague summary of changes, and in a few instances, we also failed to reference the associated issue number. (e.g. 
 This went against the Assignment 1 requirement that PRs must have a descriptive title, a body that clearly explains the changes, and a direct reference to the relevant issue.
 
 The main reason for this mistake was a combination of inexperience and time pressure. As a team, many of us were still getting used to best practices in collaborative Git workflows. We assumed that the code changes themselves would be self-explanatory.
