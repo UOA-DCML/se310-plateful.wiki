@@ -41,10 +41,13 @@ _Non-Technical Contributions_
 
 ## Shihoo Park
 _Technical Contributions_
--  text
+- Connect mongoDB and make frontend use real data from the database (Issue [#25](https://github.com/UOA-DCML/se310-plateful/issues/25))
+- Populate mongoDB with restaurant datas
+- Add backend endpoint for search filtering (Issue [#14](https://github.com/UOA-DCML/se310-plateful/issues/14))
 
 _Non-Technical Contributions_
-- text
+- Write contribution guidelines to CONTRIBUTE.md (Issue [#22](https://github.com/UOA-DCML/se310-plateful/issues/22))
+- Wiki Page
 
 ## Richman Tan
 _Technical Contributions_
