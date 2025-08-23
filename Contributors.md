@@ -32,6 +32,7 @@ _Non-Technical Contributions_
 ## Connie Ding
 _Technical Contributions_
 - Frontend setup (Issue [#6](https://github.com/UOA-DCML/se310-plateful/issues/6))
+- Implement filter controls and integrate them with backend endpoints (Issue [#13](https://github.com/UOA-DCML/se310-plateful/issues/13))
 - Consisting Styling with Tailwind CSS (Issue [#16](https://github.com/UOA-DCML/se310-plateful/issues/16))
 
 _Non-Technical Contributions_
