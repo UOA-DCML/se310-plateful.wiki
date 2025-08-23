@@ -8,7 +8,7 @@ In the early stages of development, we merged pull requests without squashing, w
 - [x] Updated the **PR template** to remind contributors to squash before merging.
 
 ### **Rebasing Issues** and Conflict Resolutions
-Another mistake we encountered was rebasing branches too late, which often caused large and difficult conflicts. We initially worked on long-lived feature branches without syncing regularly with upstream/main. When rebasing at the end, this introduced unnecessary complexity and sometimes led to accidental overwrites of others’ work.
+Another mistake we encountered was rebasing branches too late. We initially worked on long-lived feature branches without syncing regularly with upstream/main. When rebasing at the end, this sometimes led to accidental overwrites of others’ work.
 
 **Actions taken**
 - [x] Introduced a **“sync daily”** habit: `git fetch upstream && git rebase upstream/main` before working.
