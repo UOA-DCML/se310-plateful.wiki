@@ -16,7 +16,7 @@ Another mistake we encountered was rebasing branches too late. We initially work
 - [x] Added rebase command instructions to `CONTRIBUTING.md`.
 
 ### Accidental Commitment of API Keys increasing Security Risks
-At one point, we accidentally pushed an API key stored in a .env file. This mistake occurred because we had not fully set up our .gitignore file and a team member unknowingly committed local configuration files. The result was a potential security risk.
+At one point, we accidentally pushed an API key - by commiting it in the .env.example file. The result was a potential security risk.
 
 **Actions taken** 
 - [x] **Revoked and rotated** the exposed key.
