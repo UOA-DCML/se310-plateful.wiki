@@ -53,6 +53,8 @@ _Non-Technical Contributions_
 ## Richman Tan
 _Technical Contributions_
 - Created the About Page (Issue [#72](https://github.com/UOA-DCML/se310-plateful/issues/72)
+- Implemented responsive UI design for the About Page, ensuring seamless scaling across mobile devices and orientations (Issue [#76](https://github.com/UOA-DCML/se310-plateful/issues/76)
+)
 )
 
 _Non-Technical Contributions_
