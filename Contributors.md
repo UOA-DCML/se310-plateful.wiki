@@ -52,10 +52,12 @@ _Non-Technical Contributions_
 
 ## Richman Tan
 _Technical Contributions_
--  text
+- Created the About Page (Issue [#72](https://github.com/UOA-DCML/se310-plateful/issues/72)
+)
 
 _Non-Technical Contributions_
-- text
+- Assisted with documentation review
+- Contributed to discussions on UI/UX consistency
 
 ## JooHyun (Chris) Kang
 _Technical Contributions_
