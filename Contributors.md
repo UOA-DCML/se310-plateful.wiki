@@ -11,12 +11,14 @@
 _Technical Contributions_
 - MongoDB Setup 
 - SpringBoot backend setup (Issue [#7](https://github.com/UOA-DCML/se310-plateful/issues/32))
-- Search functionality (Issues [#11](https://github.com/UOA-DCML/se310-plateful/issues/11), [#12](https://github.com/UOA-DCML/se310-plateful/issues/12))
-- Creating endpoints (Issue [#32](https://github.com/UOA-DCML/se310-plateful/issues/32))
+- Implement fullstack functionality (endpoint + frontend) of searching(Issues [#11](https://github.com/UOA-DCML/se310-plateful/issues/11), [#12](https://github.com/UOA-DCML/se310-plateful/issues/12))
+- Creating endpoints for cuisine (Issue [#32](https://github.com/UOA-DCML/se310-plateful/issues/32))
 
 _Non-Technical Contributions_
 - Wiki Page
-- README
+  - Contributors Page formatting (Issue [#55](https://github.com/UOA-DCML/se310-plateful/issues/55))
+  - Endpoints (Issue [#44](https://github.com/UOA-DCML/se310-plateful/issues/44))
+- README (Issue [#36](https://github.com/UOA-DCML/se310-plateful/issues/36))
 
 ## Kimberly Zhu
 _Technical Contributions_
