@@ -66,8 +66,10 @@ _Non-Technical Contributions_
 ## JooHyun (Chris) Kang
 _Technical Contributions_
 - Created Footer (Issue [#21] (https://github.com/UOA-DCML/se310-plateful/issues/21))
+- Implemented horizontal scroll for the restaurant list (Issue [#40] (https://github.com/UOA-DCML/se310-plateful/issues/40))
 - Set up Sonar for Code Analysis (Issue [#29] (https://github.com/UOA-DCML/se310-plateful/issues/29))
 - Set up Snyk for Vulnerability Analysis (Issue [#46](https://github.com/UOA-DCML/se310-plateful/issues/46))
 
 _Non-Technical Contributions_
 - Wiki Page
+- Assisted with documentation review
