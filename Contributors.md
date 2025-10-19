@@ -97,8 +97,8 @@ _Non-Technical Contributions_
 _Technical Contributions_  
 - Improved backend request validation and error handling (Issue [#88](https://github.com/UOA-DCML/se310-plateful/issues/88))  
 - Implemented pagination for restaurant results (Issue [#90](https://github.com/UOA-DCML/se310-plateful/issues/90))
-- Implemented User Authentication and Account Creation (Issue [#82] (https://github.com/UOA-DCML/se310-plateful/issues/82))
-- Implemented Personal Recommendations based on preferred categories of restaurants( Issue [#123] (https://github.com/UOA-DCML/se310-plateful/issues/123))
+- Implemented User Authentication and Account Creation(Issue [#82](https://github.com/UOA-DCML/se310-plateful/issues/82))
+- Implemented Personal Recommendations based on preferred categories of restaurants( Issue [#123](https://github.com/UOA-DCML/se310-plateful/issues/123))
 - Made Popular Restaurants dynamic by basing it on upvote counts(Issue[#41] (https://github.com/UOA-DCML/se310-plateful/issues/41))
 
 _Non-Technical Contributions_  
