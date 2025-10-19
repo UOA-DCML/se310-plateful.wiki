@@ -5,12 +5,12 @@
 - https://github.com/shewho1119 - Shihoo Park  
 - https://github.com/Richman-Tan - Richman Tan  
 - https://github.com/jkan172 - JooHyun (Chris) Kang  
-- https://github.com/eborweed - Iberhim  
-- https://github.com/kwan244 - Kevin  
-- https://github.com/ZingZing001 - Johnson  
-- https://github.com/TrapezoidaI - Gibson  
-- https://github.com/aolin12138 - Aolin  
-- https://github.com/joshua56789 - Joshua  
+- https://github.com/eborweed - Iberhim Waheed 
+- https://github.com/kwan244 - Kevin Wang 
+- https://github.com/ZingZing001 - Johnson Zhang 
+- https://github.com/TrapezoidaI - Gibson Gao 
+- https://github.com/aolin12138 - Aolin Yang  
+- https://github.com/joshua56789 - Joshua Feng  
 
 ---
 
@@ -93,11 +93,10 @@ _Non-Technical Contributions_
 
 ---
 
-## Iberhim  
+## Iberhim Waheed
 _Technical Contributions_  
 - Improved backend request validation and error handling (Issue [#88](https://github.com/UOA-DCML/se310-plateful/issues/88))  
 - Implemented pagination for restaurant results (Issue [#90](https://github.com/UOA-DCML/se310-plateful/issues/90))  
-- Contributed to database schema refinements and testing  
 
 _Non-Technical Contributions_  
 - Assisted with backend documentation updates  
@@ -105,7 +104,7 @@ _Non-Technical Contributions_
 
 ---
 
-## Kevin  
+## Kevin Wang
 _Technical Contributions_  
 - Fixed back navigation and routing between pages (Issue [#109](https://github.com/UOA-DCML/se310-plateful/issues/109))  
 - Set up Vitest and Testing Library configuration for frontend testing (Issue [#91](https://github.com/UOA-DCML/se310-plateful/issues/91))  
@@ -118,11 +117,10 @@ _Non-Technical Contributions_
 
 ---
 
-## Johnson  
+## Johnson Zhang
 _Technical Contributions_  
 - Refactored frontend and backend classes for maintainability (Issue [#93](https://github.com/UOA-DCML/se310-plateful/issues/93))  
 - Optimized GitHub Actions workflow and build process (Issue [#94](https://github.com/UOA-DCML/se310-plateful/issues/94))  
-- Enhanced TypeScript types and folder structure  
 
 _Non-Technical Contributions_  
 - Led code quality reviews  
@@ -130,7 +128,7 @@ _Non-Technical Contributions_
 
 ---
 
-## Gibson  
+## Gibson Gao
 _Technical Contributions_  
 - Improved search query performance and caching (Issue [#95](https://github.com/UOA-DCML/se310-plateful/issues/95))  
 - Assisted with integration of frontend API calls  
@@ -141,7 +139,7 @@ _Non-Technical Contributions_
 
 ---
 
-## Aolin  
+## Aolin Yang
 _Technical Contributions_  
 - Refined UI layout and responsive design behavior (Issue [#123](https://github.com/UOA-DCML/se310-plateful/issues/123))  
 - Worked on map view improvements and dynamic marker rendering  
@@ -152,7 +150,7 @@ _Non-Technical Contributions_
 
 ---
 
-## Joshua  
+## Joshua Feng
 _Technical Contributions_  
 - Updated README with team associations (Issue [#89](https://github.com/UOA-DCML/se310-plateful/issues/89)) 
 - Added a button to provide directions to restaurants using user's current location (Issue [#70](https://github.com/UOA-DCML/se310-plateful/issues/70)
